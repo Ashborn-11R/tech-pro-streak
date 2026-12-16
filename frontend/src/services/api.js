@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const API_BASE_URL = '/api'; // Vite proxy handles this
+const API_BASE_URL = import.meta.env.VITE_API_URL || '/api';// Vite proxy handles this
 
 // Create axios instance
 const api = axios.create({
