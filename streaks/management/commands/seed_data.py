@@ -6,6 +6,10 @@ class Command(BaseCommand):
     help = 'Seeds database with mission templates and quotes'
 
     def handle(self, *args, **kwargs):
+        # Skip if the database already has missions (keeps admin edits safe)
+        if MissionTemplate.objects.exists():
+            self.stdout.write('Already seeded, skipping.')
+            return
         # Clear existing data
         MissionTemplate.objects.all().delete()
         MotivationalQuote.objects.all().delete()
