@@ -3,8 +3,7 @@
 A gamified web app that helps computer science students and junior developers build soft skills and discipline through a 30-day streak challenge. Think Duolingo's streak, GitHub's contribution graph and a discipline coach in one dark, game-style interface.
 
 **Live app:** https://tech-pro-streak.vercel.app
-**API:** https://tech-pro-streak.onrender.com/api (see [API_DOCUMENTATION.md](API_DOCUMENTATION.md))
-
+**API health check:** https://tech-pro-streak.onrender.com/api/health/ · Full reference: [API_DOCUMENTATION.md](API_DOCUMENTATION.md)
 > Hosted on free tiers. The backend sleeps when idle, so the first request after a quiet period can take up to a minute.
 
 ## Screenshots
