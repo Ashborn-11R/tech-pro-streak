@@ -28,4 +28,7 @@ urlpatterns = [
     path('admin/missions/<int:pk>/', views.AdminMissionDetail.as_view()),
     path('admin/quotes/', views.AdminQuoteList.as_view()),
     path('admin/quotes/<int:pk>/', views.AdminQuoteDetail.as_view()),
+
+    # Health check
+    path('health/', views.health, name='health'),
 ]

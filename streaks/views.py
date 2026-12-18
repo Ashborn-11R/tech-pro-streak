@@ -260,3 +260,8 @@ class AdminQuoteDetail(generics.RetrieveUpdateDestroyAPIView):
     queryset = MotivationalQuote.objects.all()
     serializer_class = AdminQuoteSerializer
     permission_classes = [IsAdminUser]
+
+@api_view(['GET', 'HEAD'])
+@permission_classes([AllowAny])
+def health(request):
+    return Response({'status': 'ok'})
